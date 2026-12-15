@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Plataforma v1.0.3 · notas da versão</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1c1b1f;--muted:#5f5b66;--line:#d9d6de;--link:#0b57d0;--code:#f1eff4;--warn-bg:#fff0d6;--warn-fg:#6b3d00}
+@media (prefers-color-scheme:dark){:root{--bg:#141318;--fg:#ececf1;--muted:#a8a4b1;--line:#3a3742;--link:#9ec1ff;--code:#24222b;--warn-bg:#4a3200;--warn-fg:#ffd9a0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:1.5rem 1rem 3rem}
+header{border-bottom:1px solid var(--line);margin-bottom:1.5rem;padding-bottom:1rem}
+header h1{font-size:1.5rem;margin:0 0 .5rem}
+.meta{color:var(--muted);margin:0}
+.sec{display:inline-block;margin-left:.5rem;padding:.1rem .6rem;border-radius:999px;background:var(--warn-bg);color:var(--warn-fg);font-size:.85rem;font-weight:600}
+h2{font-size:1.25rem;margin:1.75rem 0 .5rem}
+h3{font-size:1.05rem;margin:1.5rem 0 .5rem}
+a{color:var(--link)}
+code{background:var(--code);padding:.1rem .35rem;border-radius:4px;font-size:.9em;overflow-wrap:anywhere}
+ul{padding-left:1.25rem}
+p,li{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Plataforma v1.0.3</h1>
+<p class="meta">Notas da versão · 15/12/2026</p>
+</header>
+<h2>Novidades</h2>
+<ul><li>Nova seção <strong>Estúdio</strong> no Hub (para quem tem um papel do Estúdio): você descreve a aplicação que quer, um agente a constrói e o código vai para um repositório novo e privado na organização do GitHub do seu ambiente. Cada rodada do agente vira uma versão no histórico. Nada vai para produção.</li><li>Quem administra pode dar os papéis <strong>Construtor</strong>, <strong>Publicador</strong> e <strong>Administrador</strong> do Estúdio em Admin › Pessoas.</li></ul>
+<h2>Correções</h2>
+<ul><li>Na ficha do <strong>Marketplace</strong>, o vídeo fica ao lado de &quot;O que é&quot;, &quot;Que problema resolve&quot; e &quot;Resultado esperado&quot;, desde o topo. Acabou o espaço vazio entre o problema e o resultado. No celular, o vídeo continua logo depois do problema.</li></ul>
+<h2>Antes e depois de atualizar</h2>
+<ul><li>Antes: o <strong>serviço de agentes</strong> precisa estar atualizado antes dos runtimes; o Hub e o serviço de agentes ganham tabelas novas (só acrescentam).</li><li>Depois: em Agentes › Runtimes, salve a nova versão da imagem em <strong>Modelo padrão</strong> e recrie o runtime que for usar o Estúdio (o antigo segue funcionando para os agentes, mas não pega sessões do Estúdio).</li><li>Depois: o Estúdio precisa do GitHub App do Marketplace configurado no Hub. Para instalar as dependências dos projetos, defina <code>ESTUDIO_PACKAGES_TOKEN</code> no Hub (token de leitura dos pacotes).</li></ul>
+<h2>Segurança</h2>
+<ul><li>O agente do Estúdio nunca recebe permissão de escrita no repositório: quem grava é o Hub, que recusa arquivos protegidos (login, Dockerfile, pipeline, segredos). As dependências são instaladas sem rodar scripts de pacotes.</li></ul>
+</main>
+</body>
+</html>
