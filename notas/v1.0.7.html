@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Plataforma v1.0.7 · notas da versão</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1c1b1f;--muted:#5f5b66;--line:#d9d6de;--link:#0b57d0;--code:#f1eff4;--warn-bg:#fff0d6;--warn-fg:#6b3d00}
+@media (prefers-color-scheme:dark){:root{--bg:#141318;--fg:#ececf1;--muted:#a8a4b1;--line:#3a3742;--link:#9ec1ff;--code:#24222b;--warn-bg:#4a3200;--warn-fg:#ffd9a0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:1.5rem 1rem 3rem}
+header{border-bottom:1px solid var(--line);margin-bottom:1.5rem;padding-bottom:1rem}
+header h1{font-size:1.5rem;margin:0 0 .5rem}
+.meta{color:var(--muted);margin:0}
+.sec{display:inline-block;margin-left:.5rem;padding:.1rem .6rem;border-radius:999px;background:var(--warn-bg);color:var(--warn-fg);font-size:.85rem;font-weight:600}
+h2{font-size:1.25rem;margin:1.75rem 0 .5rem}
+h3{font-size:1.05rem;margin:1.5rem 0 .5rem}
+a{color:var(--link)}
+code{background:var(--code);padding:.1rem .35rem;border-radius:4px;font-size:.9em;overflow-wrap:anywhere}
+ul{padding-left:1.25rem}
+p,li{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Plataforma v1.0.7</h1>
+<p class="meta">Notas da versão · 17/12/2026</p>
+</header>
+<h2>Novidades</h2>
+<ul><li>Em <strong>Administração › Marca</strong>, quem administra o portal troca o nome, o logo, o símbolo, a cor principal e os textos da tela de entrada, com prévia ao vivo. A nova marca aparece em todas as telas, na tela de entrada e no título e no ícone da aba. Os e-mails passam a usar o nome escolhido.</li><li>O portal ganha um <strong>visual novo, mais limpo</strong>: fonte mais leve, textos sem caixa alta nem marcas técnicas, cantos arredondados e a cor principal da marca nos botões, links e destaques. O menu fica no topo da tela, com a lista de seções ao lado.</li><li>No menu da sua foto, escolha o <strong>tema</strong>: Automático (segue o sistema), Claro ou Escuro. A escolha fica guardada.</li><li>Campos mais fáceis: calendário em português para datas, lista com busca para escolher pessoas e opções, campo de números com botões e área para arrastar arquivos.</li><li>A <strong>Auditoria</strong> mostra cada alteração em linguagem comum (&quot;Nome: antes → depois&quot;, com nomes no lugar de códigos). O registro técnico continua disponível em &quot;Dados técnicos&quot;.</li><li>As telas mostram um esboço enquanto carregam, e as tabelas viram cartões no celular.</li></ul>
+<h2>Antes e depois de atualizar</h2>
+<ul><li>Depois: nada a fazer. O papel Admin do Hub ganha sozinho a permissão nova &quot;Mudar a marca do portal&quot;. Sem nada salvo, o portal continua com o nome de <code>HUB_PRODUCT_NAME</code> e a cor de hoje.</li><li>Depois: nada a fazer.</li></ul>
+<h2>Segurança</h2>
+<ul><li>O logo e o símbolo aceitam só PNG, JPEG ou WebP de até 512 KB, conferidos pelo conteúdo do arquivo (SVG nunca). A troca fica registrada na auditoria.</li></ul>
+</main>
+</body>
+</html>
