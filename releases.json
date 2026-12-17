@@ -2,6 +2,21 @@
   "schema": 1,
   "releases": [
     {
+      "version": "1.0.8",
+      "date": "2026-12-17",
+      "severity": "normal",
+      "minFrom": "1.0.0",
+      "minDokploy": "0.30.5",
+      "notesUrl": "https://going2custom.github.io/plataforma-releases/notas/v1.0.8.html",
+      "images": {
+        "provisionador": "ghcr.io/going2custom/provisionador:1.0.8@sha256:90c698514b2fe1e5a9f1778c328682aa089e4e5cf3d0d0f66fadf79fd059be0e",
+        "agentes": "ghcr.io/going2custom/agentes:1.0.8@sha256:45c7845748dd5b3840c2090dd99aae70c922447979db0d336516c3b2c70d8566",
+        "hub": "ghcr.io/going2custom/hub:1.0.8@sha256:43525f64c2ceb12a8313c6a32b325acf335caa7f4b9f9d6ae669d79181a4c62c",
+        "atualizador": "ghcr.io/going2custom/atualizador:1.0.8@sha256:8171318d71903bc980c2e9ff4edae63ac28704ebc787348bc74948e7469e263a",
+        "agentes-runtime": "ghcr.io/going2custom/agentes-runtime:1.0.8@sha256:80154222ea5ccd54441d702859a51649785318c02235c3eb42a51158a56e7fcb"
+      }
+    },
+    {
       "version": "1.0.7",
       "date": "2026-12-17",
       "severity": "normal",

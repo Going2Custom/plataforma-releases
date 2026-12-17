@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Plataforma v1.0.8 · notas da versão</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1c1b1f;--muted:#5f5b66;--line:#d9d6de;--link:#0b57d0;--code:#f1eff4;--warn-bg:#fff0d6;--warn-fg:#6b3d00}
+@media (prefers-color-scheme:dark){:root{--bg:#141318;--fg:#ececf1;--muted:#a8a4b1;--line:#3a3742;--link:#9ec1ff;--code:#24222b;--warn-bg:#4a3200;--warn-fg:#ffd9a0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:1.5rem 1rem 3rem}
+header{border-bottom:1px solid var(--line);margin-bottom:1.5rem;padding-bottom:1rem}
+header h1{font-size:1.5rem;margin:0 0 .5rem}
+.meta{color:var(--muted);margin:0}
+.sec{display:inline-block;margin-left:.5rem;padding:.1rem .6rem;border-radius:999px;background:var(--warn-bg);color:var(--warn-fg);font-size:.85rem;font-weight:600}
+h2{font-size:1.25rem;margin:1.75rem 0 .5rem}
+h3{font-size:1.05rem;margin:1.5rem 0 .5rem}
+a{color:var(--link)}
+code{background:var(--code);padding:.1rem .35rem;border-radius:4px;font-size:.9em;overflow-wrap:anywhere}
+ul{padding-left:1.25rem}
+p,li{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Plataforma v1.0.8</h1>
+<p class="meta">Notas da versão · 17/12/2026</p>
+</header>
+<h2>Novidades</h2>
+<ul><li><strong>Estúdio:</strong> uma habilidade do projeto agora pode ser <strong>completa</strong>: o <code>SKILL.md</code> mais os arquivos de texto que ele cita (por exemplo <code>reference/*.md</code>), como se estivesse instalada no projeto. Na área &quot;Habilidades do projeto&quot;, o botão <strong>Importar do GitHub</strong> traz a habilidade de um repositório público (repositório, pasta e versão opcionais; o conteúdo vem do commit resolvido na hora), e <strong>Enviar .zip</strong> importa a pasta da habilidade zipada (ou o zip de um repositório: vale a pasta do <code>SKILL.md</code>; até 1,5 MB). Cada habilidade pode ter até 100 arquivos (100 KB cada, 1 MB no total) e o projeto até 3 MB de habilidades.</li><li>Scripts e arquivos que não são de texto <strong>ficam de fora</strong> da importação, e a tela diz quantos. Eles só entram quando o Estúdio tiver a rede de saída restrita.</li></ul>
+<h2>Antes e depois de atualizar</h2>
+<ul><li>Depois: nada a fazer. A migração só acrescenta uma coluna; as habilidades de texto que já existem seguem iguais.</li></ul>
+</main>
+</body>
+</html>
