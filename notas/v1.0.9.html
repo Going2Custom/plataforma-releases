@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Plataforma v1.0.9 · notas da versão</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1c1b1f;--muted:#5f5b66;--line:#d9d6de;--link:#0b57d0;--code:#f1eff4;--warn-bg:#fff0d6;--warn-fg:#6b3d00}
+@media (prefers-color-scheme:dark){:root{--bg:#141318;--fg:#ececf1;--muted:#a8a4b1;--line:#3a3742;--link:#9ec1ff;--code:#24222b;--warn-bg:#4a3200;--warn-fg:#ffd9a0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:1.5rem 1rem 3rem}
+header{border-bottom:1px solid var(--line);margin-bottom:1.5rem;padding-bottom:1rem}
+header h1{font-size:1.5rem;margin:0 0 .5rem}
+.meta{color:var(--muted);margin:0}
+.sec{display:inline-block;margin-left:.5rem;padding:.1rem .6rem;border-radius:999px;background:var(--warn-bg);color:var(--warn-fg);font-size:.85rem;font-weight:600}
+h2{font-size:1.25rem;margin:1.75rem 0 .5rem}
+h3{font-size:1.05rem;margin:1.5rem 0 .5rem}
+a{color:var(--link)}
+code{background:var(--code);padding:.1rem .35rem;border-radius:4px;font-size:.9em;overflow-wrap:anywhere}
+ul{padding-left:1.25rem}
+p,li{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Plataforma v1.0.9</h1>
+<p class="meta">Notas da versão · 19/12/2026</p>
+</header>
+<h2>Novidades</h2>
+<ul><li><strong>Estúdio, projetos:</strong> <code>/estudio</code> lista seus projetos em cartões, com <strong>Novo projeto</strong>, <strong>Arquivados</strong> e <strong>Reabrir</strong> (até 5 abertos por pessoa). &quot;Encerrar sessão&quot; virou <strong>Arquivar projeto</strong>, e os atalhos fixos do chat saíram.</li><li><strong>Estúdio, acesso ao projeto:</strong> no menu ⋯, quem abriu o projeto escolhe quem do ambiente entra, com <strong>Pode editar</strong> (conversa com o agente, vê o preview e publica, se tiver a permissão de publicar) ou <strong>Pode ver</strong> (vê o projeto, a conversa, o histórico e o preview).</li><li><strong>Estúdio, conversa compartilhada:</strong> a conversa com o agente é uma só e mostra quem escreveu cada mensagem, quem mais está no projeto e quem está digitando.</li><li><strong>Estúdio, homologação e produção:</strong> <strong>Enviar para homologação</strong> confere as diretrizes e leva o que o agente fez para a homologação; <strong>Publicar</strong> leva a homologação que está no ar para a produção, sem reconstruí-la. O andamento e os endereços ficam na janela <strong>Publicação</strong> do menu ⋯. Publicar exige a permissão <code>estudio.app.publish</code>.</li><li><strong>Estúdio, preview:</strong> abre a homologação que está no ar, com a opção de voltar ao rascunho, e tem uma barra de endereço para ver qualquer rota (por exemplo <code>/sala</code>).</li><li><strong>Estúdio, dependências:</strong> o agente instala pacotes públicos do npm no app, sem rodar os scripts deles. A aba <strong>Diretrizes G2</strong> lista as novas.</li><li><strong>Estúdio, variáveis de ambiente:</strong> por projeto, separadas em homologação e produção, guardadas cifradas. <strong>Mostrar valores</strong> exibe chave e valor para quem pode editá-las, e cada leitura fica na auditoria. Chegam à aplicação quando ela sobe.</li><li><strong>Estúdio, visual livre:</strong> os projetos não precisam mais seguir o design system da Going2; o agente segue o visual que você pedir, com acessibilidade e textos em português.</li><li><strong>Estúdio, página do projeto:</strong> as ações (Enviar para homologação, Publicar, Arquivar e o menu ⋯ com acesso, variáveis e habilidades) ficam na linha do status.</li><li><strong>Aplicações:</strong> clicar no cartão abre o detalhe da aplicação (a ficha do Marketplace, quando existe); a seta no canto do cartão abre a aplicação em nova aba. &quot;Adicionar ao seu espaço&quot; e &quot;Remover atalho&quot; ficam no detalhe.</li><li><strong>Aplicações, ordem:</strong> <strong>Organizar</strong> deixa arrastar os cartões para mudar a ordem; a mesma ordem vale no Seu espaço.</li></ul>
+<h2>Correções</h2>
+<ul><li><strong>Estúdio:</strong> quem publica passa a ter o papel de administrador da aplicação do projeto (antes a primeira entrada caía em &quot;sem acesso&quot;).</li><li><strong>Estúdio:</strong> o agente tem mais passos por rodada; antes uma mudança média podia parar no meio sem salvar nada.</li></ul>
+<h2>Antes e depois de atualizar</h2>
+<ul><li>Antes: atualize o agente do Marketplace (<code>g2-marketplace-agent</code>) junto com o Hub, para ele receber as variáveis e manter no gerente as aplicações construídas do repositório.</li><li>Depois: as migrações só acrescentam (tabelas e uma coluna novas); nada a fazer.</li></ul>
+</main>
+</body>
+</html>
